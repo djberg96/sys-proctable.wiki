@@ -26,7 +26,7 @@ h2. Supported Platforms
 
 h2. Synopsis
 
-require 'pp'
+bc.. require 'pp'
 require 'sys/proctable'
 include Sys
 
