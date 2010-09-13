@@ -18,7 +18,7 @@ gem install sys-proctable --platform hpux    # HP-UX
 h2. Supported Platforms
 
 * Linux
-* FreeBSD
+* BSD
 * OS X
 * MS Windows
 * Solaris
