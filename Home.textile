@@ -1,1 +1,73 @@
-Welcome to the sys-proctable wiki!
+h2. Description
+
+The sys-proctable library provides an interface for gathering process table information. You can determine which processes are running on your system, and details about those processes.
+
+h2. Installation
+
+pre. gem install sys-proctable
+
+It may be necessary to specify a platform:
+
+pre. gem install sys-proctable --platform mswin32 # Windows
+gem install sys-proctable --platform darwin  # OS X
+gem install sys-proctable --platform linux   # Linux
+gem install sys-proctable --platform sunos   # Solaris
+gem install sys-proctable --platform bsd     # BSD
+gem install sys-proctable --platform hpux    # HP-UX
+
+h2. Supported Platforms
+
+* Linux
+* FreeBSD
+* OS X
+* MS Windows
+* Solaris
+* HP-UX
+
+h2. Synopsis
+
+require 'pp'
+require 'sys/proctable'
+include Sys
+
+ProcTable.ps{ |process|
+   pp process
+}
+
+# Sample output from OS X
+
+#<struct Struct::ProcTableStruct
+ pid=29477,
+ ppid=68,
+ pgid=68,
+ ruid=501,
+ rgid=501,
+ comm="eclipse",
+ state="run",
+ pctcpu=0.0,
+ oncpu=nil,
+ tnum=nil,
+ tdev=nil,
+ wmesg="",
+ rtime=0,
+ priority=24,
+ usrpri=0,
+ nice=0,
+ cmdline="",
+ starttime=Sat Sep 05 23:01:22 -0600 2009,
+ maxrss=nil,
+ ixrss=nil,
+ idrss=nil,
+ isrss=nil,
+ minflt=nil,
+ majflt=nil,
+ nswap=nil,
+ inblock=nil,
+ oublock=nil,
+ msgsnd=nil,
+ msgrcv=nil,
+ nsignals=nil,
+ nvcsw=nil,
+ nivcsw=nil,
+ utime=nil,
+ stime=nil>
