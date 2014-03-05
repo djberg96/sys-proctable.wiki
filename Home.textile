@@ -12,13 +12,13 @@ pre. gem install sys-proctable --platform mswin32 # Windows
 gem install sys-proctable --platform darwin  # OS X
 gem install sys-proctable --platform linux   # Linux
 gem install sys-proctable --platform sunos   # Solaris
-gem install sys-proctable --platform bsd     # BSD
+gem install sys-proctable --platform freebsd # FreeBSD
 gem install sys-proctable --platform hpux    # HP-UX
 
 h2. Supported Platforms
 
 * Linux
-* BSD
+* FreeBSD
 * OS X
 * MS Windows
 * Solaris
