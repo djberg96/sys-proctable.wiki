@@ -19,9 +19,9 @@ h2. Supported Platforms
 
 * Linux
 * FreeBSD
-* OS X
-* MS Windows
-* Solaris
+* OS X (Darwin 10.7 or later)
+* MS Windows (Windows 7 or later)
+* Solaris (SunOS 2.8 or later)
 * HP-UX
 
 h2. Synopsis
