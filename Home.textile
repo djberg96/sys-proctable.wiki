@@ -15,6 +15,14 @@ gem install sys-proctable --platform sunos   # Solaris
 gem install sys-proctable --platform freebsd # FreeBSD
 gem install sys-proctable --platform hpux    # HP-UX
 
+h2. Bundler
+
+You may need to configure Bundler to install the proper version of sys-proctable as well.
+
+    bundle config specific_platform true
+
+Otherwise, you may get an error or the code for the wrong OS.
+
 h2. Supported Platforms
 
 * Linux
