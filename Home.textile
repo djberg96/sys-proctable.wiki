@@ -17,7 +17,7 @@ gem install sys-proctable --platform hpux    # HP-UX
 
 h2. Bundler
 
-You may need to configure Bundler to install the proper version of sys-proctable.
+You may need to configure Bundler to install the proper version of sys-proctable:
 
 pre. bundle config specific_platform true
 
