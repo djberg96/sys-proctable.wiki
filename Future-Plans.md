@@ -9,3 +9,7 @@ Options will either be tailored to specific platforms, or simply ignored dependi
 `ProcTable.ps(pid: 1234, smaps: false)`
 
 This would only affect platforms that collect smaps information. On other platforms, that option would simply be ignored.
+
+## HP-UX
+
+I am going to drop support for HP-UX starting in 1.2. It is the only remaining platform that uses C code. This makes maintenance and packaging difficult since I am mixing C and Ruby code. I would like to switch it over to FFI, but I have not been able to acquire a dev environment which I could use for testing. Lastly, I don't get the impression that there are very many Ruby users running on HP-UX anyway.
