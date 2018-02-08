@@ -13,3 +13,5 @@ This would only affect platforms that collect smaps information. On other platfo
 ## HP-UX
 
 I am going to drop support for HP-UX starting in 1.2. It is the only remaining platform that uses C code. This makes maintenance and packaging difficult since I am mixing C and Ruby code. I would like to switch it over to FFI, but I have not been able to acquire a dev environment which I could use for testing. Lastly, I don't get the impression that there are very many Ruby users running on HP-UX anyway.
+
+For those rare HP-UX users who *are* out there, you can continue to use version 1.1.
