@@ -18,7 +18,7 @@ Lastly, I don't get the impression that there are very many Ruby users running o
 
 ## Solaris
 
-I will support Solaris for the 1.2 release, but the reality is that Solaris is a dying operating system that's had a shrinking market share for many years as Linux expanded. This finally culminated in the termination of all the Solaris engineers in late 2017, and the removal of any sort of road map for Solaris 12. Since there's still something of a community for Solaris 11 and/or IllumOS, and technically Solaris is still supported by Oracle until 2034, I will support it for now. However, you should not expect support to continue beyond the 1.2 release unless there's some sort of rebound.
+I will support Solaris for the 1.2 release, but the reality is that Solaris is a dying operating system that's had a shrinking market share for many years as Linux expanded. This finally culminated in Oracle's termination of all the Solaris engineers in late 2017, and the removal of any sort of road map for Solaris 12. Since there's still something of a community for Solaris 11 and/or IllumOS, and technically Solaris is still supported by Oracle until 2034, I will support it for now. However, you should not expect support to continue beyond the 1.2 release unless there's some sort of rebound.
 
 ## Test Suite
 
