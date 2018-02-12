@@ -16,6 +16,10 @@ I am going to drop support for HP-UX starting in 1.2. It is the only remaining p
 
 Lastly, I don't get the impression that there are very many Ruby users running on HP-UX anyway. The overall market share for HP-UX appears to be less than 1 percent of the Unix market, so I doubt this will affect many people in practice. For those rare HP-UX users who *are* out there, you can continue to use version 1.1.
 
+## Solaris
+
+I will support Solaris for the 1.2 release, but the reality is that Solaris is a dying operating system that's had a shrinking market share for many years as Linux expanded. This finally culminated in the termination of all the Solaris engineers in late 2017, and the removal of any sort of road map for Solaris 12. Since there's still something of a community for Solaris 11 and/or IllumOS, and technically Solaris is still supported by Oracle until 2034, I will support it for now. However, you should not expect support to continue beyond the 1.2 release unless there's some sort of rebound.
+
 ## Test Suite
 
 I'm going to get with the times and switch from test-unit to rspec. This will also solve some issues with Travis CI where the test-unit gem and the test-unit library in the stdlib sometimes get in each other's way.
