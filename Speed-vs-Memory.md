@@ -14,6 +14,6 @@ This approach reads everything into memory and then hands it to you as an array.
 
 ## Other Options
 
-Starting with version 1.2, you will be able to disable certain information from being collected using keyword arguments. For example, smaps information on Linux can consume a fair amount of memory, so you may want to disable that if you don't care about smaps information.
+Starting with version 1.2, you can disable certain information from being collected using keyword arguments. For example, smaps information on Linux can consume a fair amount of memory, so you may want to disable that if you don't care about smaps information.
 
 `Sys::ProcTable.ps(smaps: false)`
