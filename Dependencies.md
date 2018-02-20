@@ -11,3 +11,9 @@ Technically the FFI gem is not a dependency for every operating system. It is cu
 Issues like https://github.com/bundler/bundler/issues/5536 (which was never really solved, btw) were a nuisance, and telling people to tweak their bundle config over and over became tiresome.
 
 In any case, if you're on a platform other than OSX or FreeBSD, and you want to bypass the FFI dependency, just use the `--force` option during a `gem install`.
+
+## RSpec
+
+As of version 1.2.0 the test suite was switched from test-unit2 to rspec. This was both because of obscure issues caused by conflicts between the stdlib and the gem, but also because rspec appears to be the preferred testing gem of choice these days.
+
+Note that this is only a development dependency. You do not need it to install the sys-proctable gem.
