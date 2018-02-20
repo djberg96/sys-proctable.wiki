@@ -27,3 +27,5 @@ I will support Solaris for the 1.2 release, but the reality is that Solaris is a
 ## Test Suite
 
 I'm going to get with the times and switch from test-unit to rspec. This will also solve some issues with Travis CI where the test-unit gem and the test-unit library in the stdlib sometimes get in each other's way.
+
+Update: As of version 1.2.0, the sys-proctable gem now uses rspec.
