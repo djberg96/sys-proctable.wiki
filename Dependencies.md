@@ -6,7 +6,7 @@ But really, if you're using anything less than Ruby 2.2 in any sort of productio
 
 ## FFI
 
-Technically the FFI gem is not a dependency for every operating system. It is currently only needed for OSX and FreeBSD. This was done to simplify gem creation, and eliminate the need to release platform-specific gems. One of the driving forces behind this was Bundler, which never could get its act together when it came to this gem.
+Technically the FFI gem is not a dependency for every operating system. It is currently only needed for OSX and FreeBSD. Setting it as a universal dependency was done to simplify gem creation, and eliminate the need to release platform-specific gems. One of the driving forces behind this was Bundler, which never could get its act together when it came to this gem.
 
 Issues like https://github.com/bundler/bundler/issues/5536 (which was never really solved, btw) were a nuisance, and telling people to tweak their bundle config over and over became tiresome.
 
