@@ -12,6 +12,8 @@ Issues like https://github.com/bundler/bundler/issues/5536 (which was never real
 
 In any case, if you're on a platform other than OSX or FreeBSD, and you want to bypass the FFI dependency, just use the `--force` option during a `gem install`.
 
+Of course, if you already have FFI as a dependency for some other gem in your project (quite possible), then this is a non-issue in practice.
+
 ## RSpec
 
 As of version 1.2.0 the test suite was switched from test-unit2 to rspec. This was both because of obscure issues caused by conflicts between the stdlib and the gem, but also because rspec appears to be the preferred testing gem of choice these days.
