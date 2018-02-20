@@ -6,7 +6,7 @@ h2. Installation
 
 pre. gem install sys-proctable
 
-It may be necessary to specify a platform:
+On version 1.1.5 or earlier, it may be necessary to specify a platform:
 
 pre. gem install sys-proctable --platform mswin32 # Windows
 gem install sys-proctable --platform darwin  # OS X
@@ -17,7 +17,7 @@ gem install sys-proctable --platform hpux    # HP-UX
 
 h2. Bundler
 
-You may need to configure Bundler to install the proper version of sys-proctable:
+On version 1.1.5 or earlier, you may need to configure Bundler to install the proper version of sys-proctable:
 
 pre. bundle config specific_platform true
 
@@ -30,7 +30,8 @@ h2. Supported Platforms
 * OS X (Darwin 10.7 or later)
 * MS Windows (Windows 7 or later)
 * Solaris (SunOS 2.8 or later)
-* HP-UX
+
+Support for HP-UX was dropped in version 1.2. If you still need it, just install version 1.1.5 or earlier.
 
 h2. Synopsis
 
