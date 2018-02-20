@@ -18,7 +18,7 @@ I am going to drop support for HP-UX starting in 1.2. It is the only remaining p
 
 Lastly, I don't get the impression that there are very many Ruby users running on HP-UX anyway. The overall market share for HP-UX appears to be less than 1 percent of the Unix market, so I doubt this will affect many people in practice. For those rare HP-UX users who *are* out there, you can continue to use version 1.1.
 
-Update: This was officially dropped in 1.2.0.
+Update: HP-UX was officially dropped in 1.2.0.
 
 ## Solaris
 
