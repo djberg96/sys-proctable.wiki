@@ -16,6 +16,6 @@ Of course, if you already have FFI as a dependency for some other gem in your pr
 
 ## RSpec
 
-As of version 1.2.0 the test suite was switched from test-unit2 to rspec. This was both because of obscure issues caused by conflicts between the stdlib and the gem, but also because rspec appears to be the preferred testing gem of choice these days.
+As of version 1.2.0 the test suite was switched from test-unit2 to rspec. This was both because of occasional, obscure issues caused by conflicts between the stdlib and the test-unit2 gem, but also because rspec appears to be the preferred testing gem of choice these days.
 
 Note that this is only a development dependency. You do not need it to install the sys-proctable gem.
