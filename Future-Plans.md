@@ -1,16 +1,14 @@
-Starting in version 1.2, the arguments to the `ps` method will change. Instead of taking an optional pid, it will switch to using keyword arguments. This allows greater flexibility in terms of internal semantics that users can take advantage of. Mainly this would allow platforms to skip over certain bits of data collection they don't need in order to reduce memory and/or increase performance.
+Starting in version 1.2, the arguments to the `ps` method have changed. Instead of taking an optional pid, it uses keyword arguments. This allows greater flexibility in terms of internal semantics that users can take advantage of. Mainly this allows platforms to skip over certain bits of data collection they don't need in order to reduce memory and/or increase performance.
 
-So, instead of `ProcTable.ps(1234)` it will become `ProcTable.ps(pid: 1234)`
+So, instead of `ProcTable.ps(1234)` it's now `ProcTable.ps(pid: 1234)`
 
-On Windows, instead of `ProcTable.ps(1234, some_host)` it will become `ProcTable.ps(pid: 1234, host: some_host)`
+On Windows, instead of `ProcTable.ps(1234, some_host)` it's `ProcTable.ps(pid: 1234, host: some_host)`
 
-Options will either be tailored to specific platforms, or simply ignored depending on the underlying implementation. For example, you could still write cross-platform code like so:
+Options are either tailored to specific platforms, or simply ignored depending on the underlying implementation. For example, you could still write cross-platform code like so:
 
 `ProcTable.ps(pid: 1234, smaps: false)`
 
-This would only affect platforms that collect smaps information. On other platforms, that option would simply be ignored.
-
-Update: This was officially implemented in version 1.2.0, which has been released.
+This only affects platforms that collect smaps information. On other platforms, that option is simply ignored.
 
 ## HP-UX
 
