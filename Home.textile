@@ -1,6 +1,6 @@
 h2. Description
 
-The sys-proctable library provides an interface for gathering process table information. You can determine which processes are running on your system, and details about those processes.
+The sys-proctable library provides a common interface for gathering process table information on different operating systems. You can determine which processes are running on your system, and details about those processes.
 
 h2. Installation
 
