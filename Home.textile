@@ -30,6 +30,7 @@ h2. Supported Platforms
 * OS X (Darwin 10.7 or later)
 * MS Windows (Windows 7 or later)
 * Solaris (SunOS 2.8 or later)
+* AIX (5.3 or later)
 
 Support for HP-UX was dropped in version 1.2. If you still need it, just install version 1.1.5 or earlier.
 
