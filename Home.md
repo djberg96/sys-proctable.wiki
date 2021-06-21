@@ -1,29 +1,31 @@
-h2. Description
+## Description
 
 The sys-proctable library provides a common interface for gathering process table information on different operating systems. You can determine which processes are running on your system, and details about those processes.
 
-h2. Installation
+## Installation
 
-pre. gem install sys-proctable
+`gem install sys-proctable`
 
 On version 1.1.5 or earlier, it may be necessary to specify a platform:
 
-pre. gem install sys-proctable --platform mswin32 # Windows
+```bash
+gem install sys-proctable --platform mswin32 # Windows
 gem install sys-proctable --platform darwin  # OS X
 gem install sys-proctable --platform linux   # Linux
 gem install sys-proctable --platform sunos   # Solaris
 gem install sys-proctable --platform freebsd # FreeBSD
 gem install sys-proctable --platform hpux    # HP-UX
+```
 
-h2. Bundler
+## Bundler
 
 On version 1.1.5 or earlier, you may need to configure Bundler to install the proper version of sys-proctable:
 
-pre. bundle config specific_platform true
+`bundle config specific_platform true`
 
 Otherwise, you may get an error or the code for the wrong OS.
 
-h2. Supported Platforms
+## Supported Platforms
 
 * Linux
 * FreeBSD
@@ -34,9 +36,10 @@ h2. Supported Platforms
 
 Support for HP-UX was dropped in version 1.2. If you still need it, just install version 1.1.5 or earlier.
 
-h2. Synopsis
+## Synopsis
 
-bc.. require 'awesome_print'
+```ruby
+require 'awesome_print'
 require 'sys/proctable'
 include Sys
 
@@ -144,3 +147,4 @@ ProcTable.ps{ |process|
     }
   ]
 }
+```
