@@ -41,9 +41,8 @@ Support for HP-UX was dropped in version 1.2. If you still need it, just install
 ```ruby
 require 'awesome_print'
 require 'sys/proctable'
-include Sys
 
-ProcTable.ps{ |process|
+Sys::ProcTable.ps{ |process|
    ap process
 }
 
