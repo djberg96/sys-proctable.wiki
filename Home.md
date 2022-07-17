@@ -8,7 +8,7 @@ The sys-proctable library provides a common interface for gathering process tabl
 
 On version 1.1.5 or earlier, it may be necessary to specify a platform:
 
-```bash
+```console
 gem install sys-proctable --platform mswin32 # Windows
 gem install sys-proctable --platform darwin  # OS X
 gem install sys-proctable --platform linux   # Linux
