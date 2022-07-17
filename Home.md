@@ -4,7 +4,9 @@ The sys-proctable library provides a common interface for gathering process tabl
 
 ## Installation
 
-`gem install sys-proctable`
+```console
+gem install sys-proctable
+```
 
 On version 1.1.5 or earlier, it may be necessary to specify a platform:
 
