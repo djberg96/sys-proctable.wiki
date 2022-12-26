@@ -31,6 +31,7 @@ Otherwise, you may get an error or the code for the wrong OS.
 
 * Linux
 * FreeBSD
+* DragonflyBSD
 * OS X (Darwin 10.7 or later)
 * MS Windows (Windows 7 or later)
 * Solaris (SunOS 2.8 or later)
