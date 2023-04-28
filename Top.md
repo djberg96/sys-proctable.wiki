@@ -1,7 +1,7 @@
 The sys-proctable also comes with a `Sys::Top` class. It contains a single class method, `top`. By default this will return an array of the top 10 processes using the `pctcpu` (percent CPU) field.
 
 ## Synopsis
-```
+```ruby
 # Use the defaults
 Sys::Top.top
 
