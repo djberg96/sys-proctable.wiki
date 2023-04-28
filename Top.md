@@ -14,4 +14,4 @@ Sys::Top.top(5, :rss)
 
 ## Mac and AIX
 
-By default, MacOS and AIX will use the pid number, rather than `pctcpu`. You can, of course, alter this behavior by specifying the field you would like to use as the second argument to the `top` method.
+By default, MacOS and AIX will use the pid number instead of `pctcpu`. You can, of course, alter this behavior by specifying the field you would like to use as the second argument to the `top` method.
